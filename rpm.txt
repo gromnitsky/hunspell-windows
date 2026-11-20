@@ -1,0 +1,93 @@
+# main libhunspell*.dll
+mingw64-hunspell
+# executables
+mingw64-hunspell-tools
+
+# Runtime deps for executables
+
+# iconv.dll
+mingw64-win-iconv
+# libgcc_s_seh-1.dll
+mingw64-libgcc
+# libintl-8.dll
+mingw64-gettext
+# libstdc++-6.dll
+mingw64-libstdc++
+# libwinpthread-1.dll
+mingw64-winpthreads
+# libreadline8.dll
+mingw64-readline
+# libtermcap-0.dll
+mingw64-termcap
+
+# Dictionaries
+libreoffice-dict-af
+libreoffice-dict-an
+libreoffice-dict-ar
+libreoffice-dict-as
+libreoffice-dict-be
+libreoffice-dict-bg
+libreoffice-dict-bn_BD
+libreoffice-dict-bo
+libreoffice-dict-br
+libreoffice-dict-bs
+libreoffice-dict-ca
+libreoffice-dict-ckb
+libreoffice-dict-cs
+libreoffice-dict-da
+libreoffice-dict-de
+libreoffice-dict-el
+libreoffice-dict-en-AU
+libreoffice-dict-en-CA
+libreoffice-dict-en-GB
+libreoffice-dict-en-US
+libreoffice-dict-en-ZA
+libreoffice-dict-eo
+libreoffice-dict-es
+libreoffice-dict-et
+libreoffice-dict-fa
+libreoffice-dict-fr
+libreoffice-dict-gd
+libreoffice-dict-gl
+libreoffice-dict-gu
+libreoffice-dict-gug
+libreoffice-dict-he
+libreoffice-dict-hi
+libreoffice-dict-hr
+libreoffice-dict-hu
+libreoffice-dict-id
+libreoffice-dict-is
+libreoffice-dict-it
+libreoffice-dict-kmr
+libreoffice-dict-kn
+libreoffice-dict-ko
+libreoffice-dict-lo
+libreoffice-dict-lt
+libreoffice-dict-lv
+libreoffice-dict-mn
+libreoffice-dict-mr
+libreoffice-dict-nb
+libreoffice-dict-ne
+libreoffice-dict-nl
+libreoffice-dict-nn
+libreoffice-dict-oc
+libreoffice-dict-or
+libreoffice-dict-pa
+libreoffice-dict-pl
+libreoffice-dict-pt
+libreoffice-dict-pt-BR
+libreoffice-dict-ro
+libreoffice-dict-sa
+libreoffice-dict-si
+libreoffice-dict-sk
+libreoffice-dict-sl
+libreoffice-dict-sq
+libreoffice-dict-sr
+libreoffice-dict-sv
+libreoffice-dict-sw
+libreoffice-dict-ta
+libreoffice-dict-te
+libreoffice-dict-th
+libreoffice-dict-tr
+libreoffice-dict-uk
+libreoffice-dict-vi

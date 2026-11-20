@@ -1,38 +1,38 @@
-# hunspell windows
+<img alt='' src='screenshot.png' style='max-width: 600px'>
 
-Create an x64 hunspell windows binary bundle with all the dicts from
-the libreoffice repo.
+Fedora's repos contain a cross-compiled version of Hunspell. This
+makefile downloads it, its dependencies, and dictionaries, then
+repackages the minimal subset of files into a single .zip archive.
 
-The hunspell binaries are downloaded from the MSYS2 mirrors; the
-libreoffice dicts are renamed to match `language_territory` locale
-names, like `uk_UA` or `en_GB`.
+This isn't a generic Hunspell binaries distribution, but a bundle for
+use with Emacs under Windows.
 
 ## Usage
 
-The makefile works under Cygwin, MSYS2 or any modern Linux distro.
+1. Download an archive from `Releases` page.
+2. Unpack it to, say, `$env:APPDATA/.emacs.d/hunspell-windows`.
+3. Add to `~/.emacs`:
 
-The easiest way to run it under Windows is to download MSYS2, run
-`msys2.exe` &:
+   ~~~
+   (setq my-hunspell-dir (expand-file-name "~/.emacs.d/hunspell-windows"))
+   (if (file-exists-p (file-name-concat my-hunspell-dir "src.txt"))
+     (with-eval-after-load "ispell"
+       (setq ispell-program-name
+             (file-name-concat my-hunspell-dir "usr/bin/hunspell.exe"))
+       (setenv "DICPATH" (file-name-concat my-hunspell-dir "usr/share/hunspell"))
+       (setenv "DICTIONARY" "en_GB")))
+   ~~~
+
+## Build
+
+(Tested on Fedora only.)
 
 ~~~
-$ pacman -S git patch zip make
-$ git clone ...
-$ cd hunspell-windows
+$ sudo dnf install bsdtar zip
 $ make
 ~~~
 
-The resulting .zip (~74MB) should be in `_out/` dir.
-
-## Emacs
-
-http://gromnitsky.blogspot.com/2016/09/emacs-251-hunspell.html
-
-## How to update Makefile
-
-For new versions of hunspell/dicts, edit the vars:
-
-* `pkg` (pacman packages for hunspell & its deps)
-* `dict.repo.ref` (libreoffice git ref)
+The resulting .zip (~81MB) should be in `_out/x86_64` dir.
 
 ## License
 
